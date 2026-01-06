@@ -1,9 +1,11 @@
 version: "3.8"
 
 services:
-  webapp:
-    image: examples/web
-    ports:
-      - "{host_port}:{container_port}"
+  wol:
+    image: ghcr.io/trugamr/wol:latest
+    container_name: wol
+    command: serve # To start the web interface
+    network_mode: "host"
+    restart: always
     volumes:
-      - "/var/apps/wol/shares/wol/data:/data"
+      - "/var/apps/wol/shares/wol/config.yaml:/etc/wol/config.yaml"
