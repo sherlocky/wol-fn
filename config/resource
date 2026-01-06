@@ -14,17 +14,7 @@
         "shares":
         [
             {
-                "name": "wol",
-                "permission":
-                {
-                    "rw":
-                    [
-                        "docker-wol"
-                    ]
-                }
-            },
-            {
-                "name": "wol/config.yaml",
+                "name": "woldata",
                 "permission":
                 {
                     "rw":

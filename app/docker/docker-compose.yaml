@@ -8,4 +8,4 @@ services:
     network_mode: "host"
     restart: always
     volumes:
-      - "/var/apps/wol/shares/wol/config.yaml:/etc/wol/config.yaml"
+      - "/var/apps/wol/shares/woldata/config.yaml:/etc/wol/config.yaml"
