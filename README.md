@@ -1,6 +1,9 @@
 # 飞牛wol应用包
 > 基于开源项目 https://github.com/Trugamr/wol
 
+wol是一个用于发送唤醒局域网(Wake-On-LAN/WOL)魔法包的工具（可以唤醒局域网下的其他设备，支持CLI命令和网页界面）。
+
+---
 目前需要手动安装
 
 ## 安装后配置
