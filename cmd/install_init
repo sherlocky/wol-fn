@@ -1,5 +1,8 @@
 #!/bin/bash
 
 ### This script is called before the user installs the application.
+# /var/apps/wol/shares/woldata
+mkdir -p "/var/apps/${TRIM_APPNAME}/shares/${TRIM_APPNAME}data"
+cp "/var/apps/${TRIM_APPNAME}/target/config.yaml" "/var/apps/${TRIM_APPNAME}/shares/${TRIM_APPNAME}data/config.yaml"
 
 exit 0

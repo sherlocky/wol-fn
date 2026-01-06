@@ -2,11 +2,6 @@
 
 FILE_PATH="${TRIM_APPDEST}/docker/docker-compose.yaml"
 
-# /var/apps/wol/shares/woldata
-mkdir -p "/var/apps/${TRIM_APPNAME}/shares/${TRIM_APPNAME}data"
-cp "/var/apps/${TRIM_APPNAME}/target/config.yaml" "/var/apps/${TRIM_APPNAME}/shares/${TRIM_APPNAME}data/config.yaml"
-
-
 is_docker_running () {
     DOCKER_NAME=""
 
