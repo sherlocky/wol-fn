@@ -2,4 +2,18 @@
 
 ### This script is called before the user installs the application.
 
+mkdir -p "${TRIM_DATA_SHARE_PATHS}/wol/config"
+echo 'machines:
+  - name: PC1
+    mac: "11:11:11:11:11:11"
+    ip: "192.168.1.123" # Optional, for status checking
+  - name: Box2
+    mac: "11:11:11:11:11:22"
+
+server:
+  listen: ":${TRIM_SERVICE_PORT:-7777}" # Optional, defaults to :7777
+
+ping:
+  privileged: true # Optional, set to true if you need privileged ping' > "${TRIM_DATA_SHARE_PATHS}/wol/config/config.yaml"
+
 exit 0
