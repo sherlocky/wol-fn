@@ -1,10 +1,10 @@
 appname               = wol
-version               = 1.0.0
-display_name          = display-name
-desc                  = app-description
+version               = 0.1.0
+display_name          = wol
+desc                  = wol是一个用于发送唤醒局域网(Wake-On-LAN/WOL)魔法包的工具（可以唤醒局域网下的其他设备，支持CLI命令和网页界面）。项目地址: https://github.com/Trugamr/wol
 arch                  = x86_64
 source                = thirdparty
-maintainer            = your-name
-distributor           = your-name
+maintainer            = trugamr
+distributor           = Sherlocky
 desktop_uidir         = ui
 desktop_applaunchname = wol.Application
