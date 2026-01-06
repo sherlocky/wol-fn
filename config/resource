@@ -1,0 +1,38 @@
+{
+    "docker-project":
+    {
+        "projects":
+        [
+            {
+                "name": "wol",
+                "path": "docker"
+            }
+        ]
+    },
+    "data-share":
+    {
+        "shares":
+        [
+            {
+                "name": "wol",
+                "permission":
+                {
+                    "rw":
+                    [
+                        "docker-wol"
+                    ]
+                }
+            },
+            {
+                "name": "wol/data",
+                "permission":
+                {
+                    "rw":
+                    [
+                        "docker-wol"
+                    ]
+                }
+            }
+        ]
+    }
+}
