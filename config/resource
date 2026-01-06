@@ -24,7 +24,7 @@
                 }
             },
             {
-                "name": "wol/data",
+                "name": "wol/config.yaml",
                 "permission":
                 {
                     "rw":
