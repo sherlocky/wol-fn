@@ -1,6 +1,6 @@
 appname               = wol
 version               = 0.1.0
-display_name          = wol(Wake-On-LAN)
+display_name          = wol (Wake-On-LAN)
 desc                  = <p>wol是一个用于发送唤醒局域网(Wake-On-LAN/WOL)魔法包的工具（可以唤醒局域网下的其他设备，支持CLI命令和网页界面）。</p><p>项目地址: https://github.com/Trugamr/wol</p>
 arch                  = x86_64
 source                = thirdparty
